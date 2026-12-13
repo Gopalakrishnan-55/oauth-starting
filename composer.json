@@ -1,0 +1,28 @@
+{
+    "name": "zealphp/project",
+    "type": "project",
+    "description": "A simple project to demonstrate the usage of ZealPHP",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Sibidharan\\ZealphpProject\\": "src/",
+            "MyProject\\": "src/"
+        },
+        "classmap": [
+            "src/Learn/"
+        ]
+    },
+    "authors": [
+        {
+            "name": "Sibidharan",
+            "email": "sibidharan@icloud.com"
+        }
+    ],
+    "require": {
+        "zealphp/zealphp": "^0.4.15",
+        "league/oauth2-server": "^8.5",
+        "nyholm/psr7": "^1.8",
+        "nyholm/psr7-server": "^1.1"
+    },
+    "repositories": {}
+}
